@@ -1,0 +1,226 @@
+/*Selector de etiqueta*/
+body{
+    background-color: rgb(255, 255, 255);
+    font-family: 'Times New Roman', Times, serif;
+    font-size:12pt;
+    color:black
+    text-align:center;
+    
+}
+/*Selector de clase(más específico que el de etiqueta)*/
+.titulo,.intro{
+    max-width: 1500px;
+    margin:10px auto;
+    clear:both;/*se coloca debajo de las otras cajas automaticamente*/
+    padding: 10px;
+    box-sizing: border-box;
+}
+.titulo{
+    border:4pt;
+    text-align: center;
+    font-size: 30pt;
+    background-color: gold;
+    border: black 5px solid;
+}
+.intro{
+    border:4pt;
+    text-align: center;
+    font-size: 15pt;
+    background-color: greenyellow;
+    border: black 5px solid; 
+}
+.intro::first-letter{
+    font-size: 25pt;
+    color: hotpink;
+}
+.cont123{
+    border:4pt;
+    background-color: blue;
+    border: black 5px solid;
+    padding:10px; 
+    box-sizing: border-box;
+    height:700px;
+    width:100%;
+    
+}
+.cont1{
+    background-color: aliceblue;
+    border: black 5px solid; 
+    width: 33%;
+    float:left;
+    box-sizing: border-box;
+    height:650px;
+    
+}
+.cont2{
+    background-color: aliceblue;
+    border: black 5px solid; 
+    width: 33%;
+    float:left;
+    box-sizing: border-box;
+    height:650px;
+}
+.cont3{
+    background-color: aliceblue;
+    border: black 5px solid; 
+    width: 33%;
+    float:left;
+    box-sizing: border-box;
+    height:650px;
+}
+.cont45{
+    border:4pt;
+    background-color:aliceblue;
+    border: black 5px solid;
+    padding:10px; 
+    box-sizing: border-box;
+    margin:10px;
+    clear:both;
+    
+}
+.cont4,.cont5{
+    background-color: aqua;
+    max-width: 1500px;
+    border:4pt;
+    clear:both;
+    box-sizing: border-box;
+    margin:10px auto;
+}
+.cont4{
+    border:4pt;
+    text-align: center;
+    border: black 5px solid; 
+    background-color:gainsboro;
+    clear:both;
+    padding-left: 10px;
+    box-sizing: border-box;
+    box-align: center;
+    width: calc(100%-10px);
+}
+.cont5{
+    border:4pt;
+    text-align: center;
+    border: black 5px solid; 
+    background-color:  gainsboro;
+    clear:both;
+    padding-left: 10px;
+    box-sizing: border-box;
+    box-align: center;
+    width: calc(100%-10px);
+}
+/*Selector de id(más específico que los anteriores)*/
+#ENL, #ENL_INT{
+    font-size:14pt;
+    color:blueviolet;
+}
+/*Selector de descendientes(se lee de derecha a izquierda)*/
+body p{
+    text-align:justify;
+}
+
+
+
+
+/*selector universal*/
+/*estilo de la tabla*/
+table *{
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-color:orange ;
+    border-style: double;
+    border-width: 1px;
+}
+table{
+    width:60%;
+    margin:0 auto;
+}
+table tbody{
+    background-color: hotpink;
+    height:50px;
+}
+caption{
+    color:cadetblue;
+    font: size 25px;
+    background-color: yellow;
+}
+th{
+    border-color: honeydew;
+    border-style: dotted;
+    border-width: 1pt;
+}
+td{
+    border-color: rgb(2, 255, 65);
+    color:aqua;
+    border-style: hidden;
+    border-width: 1pt;
+}
+.firma{
+    text-align: center;
+    text-size-adjust: 8pt;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: orchid;
+    color: darkseagreen;
+    margin:10px auto;
+}
+.contenedor{
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1500px;
+    height: 430px;
+    border: black 5px solid;
+
+}
+.caja1,.caja2{
+    box-sizing: border-box;
+    height:200px;
+    width:50%;
+    padding:10px;
+    
+}
+.caja1{
+    background-color: cornflowerblue;
+    float:left;
+}
+.caja2{
+    background-color: magenta;
+    float: right;
+}
+.caja3{
+    background-color: firebrick;
+    box-sizing: content-box;
+    width: calc(100%-10px);/*ocupa todo el ancho menos el borde del contenedor*/
+    height:200px;
+    margin:10px auto;
+    clear:both;/*se coloca debajo de las otras cajas automaticamente*/
+    padding: 10px;
+}
+.fuera{
+    box-sizing: border-box;
+    width:100%;
+    height:200px;
+    border: black 5px solid;
+    background-color: crimson;
+    max-width: 1500px;
+    text-align: center;
+}
+a:visited:hover{
+    color: blueviolet;
+}
+h2:before{
+    margin-top:20px
+}
+.cont123::after{
+    content:"";
+    display:block;
+    clear:both;
+}
+figcaption::before{
+    height:5px;
+    display:block;
+    clear: both;
+    
+}
+figcaption{
+    font-style: oblique;
+}
+
